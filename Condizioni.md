@@ -9,6 +9,11 @@ Qualora non dovesse funzionare qualcosa ti prego di aprire un ticket.
 >    Possibilmente "New Issue", inserendo il file log e scrivendo accuratamente il problema
 [Segnala qui il problema](https://github.com/HoloKi/BitHeroesBot/issues)
 
+Non abilitato al secondo monitor!
+Tenerlo nel primo monitor.
+
+Disabilitate lo salvaschermo, evitando che si spenga lo schermo dopo un lungo termine di inattività!
+
 Lingua = Italiana/Italia
 
 Finestrato = 800x480
