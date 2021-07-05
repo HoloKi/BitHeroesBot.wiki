@@ -14,20 +14,20 @@ Tenerlo nel primo monitor.
 
 Disabilitate lo salvaschermo, evitando che si spenga lo schermo dopo un lungo termine di inattività!
 
-Lingua = Italiana/Italia
+**Lingua** = Italiana/Italia
 
-Finestrato = 800x480
+**Finestrato** = 800x480
 
 ATTENZIONE: vi prego di mettere già in auto le varie funzioni del gioco come raid pvp cimento etc...!
 
-Auto-persuade with gold = spuntate tutto o a vostra indiscrezione con le gems.
+**Auto-persuade with gold **= spuntate tutto o a vostra indiscrezione con le gems.
 >Il bot non è in grado di riconoscere se un famiglio si voglia unire a voi!
 
-Auto-bride with gems = a vostra indiscrezione. In caso regolatevi anche con auto-persuade with gold.
+**Auto-bride with gems** = a vostra indiscrezione. In caso regolatevi anche con auto-persuade with gold.
 
-Declino famiglia duplicato =  a vostra indiscrezione (vedi il persuade).
+**Declino famiglia duplicato** =  a vostra indiscrezione (vedi il persuade).
 
-Rifiuta mercanti =  spuntate tutto!
+**Rifiuta mercanti** =  spuntate tutto!
 
-Rifiuta tesori = spuntate!
+**Rifiuta tesori** = spuntate!
 
