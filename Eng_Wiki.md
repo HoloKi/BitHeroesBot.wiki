@@ -1,5 +1,7 @@
-How to install
+[How to install](https://github.com/HoloKi/BitHeroesBot/wiki/%5BENG%5D-How-to-install)
 
-Conditions
+[Conditions](https://github.com/HoloKi/BitHeroesBot/wiki/%5BENG%5D-Conditions)
 
-Problems
+[Common mistakes](https://github.com/HoloKi/BitHeroesBot/wiki/%5BENG%5D-Common-Mistakes)
+
+Thank you PastShadie for the translations!
