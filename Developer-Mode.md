@@ -95,3 +95,29 @@ raid, pvp, gvg etc.
 ```
 
 Additional function
+
+# HOW TO CHANGE THE SENSITIVITY AFTER TESTING IT WITH THE DEVELOPER MODE?
+
+All sensitivities are stored in the data.json file which will be generated every time the bot is opened for the first time.
+**(TO RESET DATA.JSON IN CASE OF ERROR, JUST DELETE IT AND START THE BOT)**
+
+Open the data.json file, with notepad ++ or the built-in Windows blocknote
+
+Edit the desired part of the bot.
+
+Example:
+- to edit the sensitivity of the main button raid, gvg etc, just change the number related to the name of the function as shown in the image.
+
+<a href="https://ibb.co/Z69KQwG"><img src="https://i.ibb.co/JRZ2Ybm/data1.png" alt="data1" border="0"></a>
+
+To change the values ​​with those tested just edit the number inside the "x"
+
+example:
+```
+"pvp": "0.5"
+to
+"pvp": "0.6"
+```
+
+
+
