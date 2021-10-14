@@ -45,6 +45,8 @@ The sensitivity must be from 0.3 to 1 this means that at 1 the bot looks for the
 So I advise you to start from 0.5 which is by default and then gradually increase or decrease
 **IF THE BOT DOES NOT RECOGNIZE THE IMAGE WITH ALL POSSIBLE VARIABLES, I INVITE YOU TO CHANGE THE IMAGE WITH A SCREENSHOT DIRECTLY FROM YOUR GAME**
 
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/SVmSJmN/screen1.png" alt="screen1" border="0"></a>
+
 ## 2) Check:
 
 This option allows you to test the sensitivity of the bot in recognizing the specific image
@@ -77,6 +79,7 @@ example:
 NONE = image not found
 cords = (x,y) coordinates of the image
 ```
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/SVmSJmN/screen1.png" alt="screen1" border="0"></a>
 
 **WATCH OUT:**
 The sensitivity must be from 0.3 to 1 this means that at 1 the bot looks for the image perfectly as it was saved while with 0.3 it will be less sensitive.
